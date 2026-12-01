@@ -22,4 +22,4 @@ jobs:
       actions: read
       contents: read
     steps:
-      - uses: jabrown93/ci/actions/codeql@2eb32af10e7dd154807d0ec933761326c1fc5b40 # codeql-v1.0.17
+      - uses: jabrown93/ci/actions/codeql@28529a27e9bceffd466a3093dea805cadd458ef1 # codeql-v1.0.18
