@@ -1,6 +1,6 @@
 services:
   mockServer:
-    image: mockserver/mockserver:9.4.0@sha256:b54cb4aa72605b43ff9b728e5750d7beceb8f2d203d77ad9cb47743c5446ded6
+    image: mockserver/mockserver:9.4.1@sha256:26fbb78c1b86815981867bcf202f5c9d35ab4b6aa8102e7a786f8ba21b6799f2
     ports:
       - 1080:1080
     environment:
