@@ -23,7 +23,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   release:
-    uses: jabrown93/ci/.github/workflows/npm-release.yml@2d15cde78735608e1308cafd90fd3ab2625b899a # workflows-v3.0.10
+    uses: jabrown93/ci/.github/workflows/npm-release.yml@bdf1650c6e578fd24368e1c769fc2b5d0548bf6e # workflows-v3.0.11
     permissions:
       contents: write
       issues: write
