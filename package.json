@@ -74,7 +74,7 @@
     "homebridge": "2.5.1",
     "homebridge-config-ui-x": "5.30.2",
     "husky": "9.1.7",
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.0",
     "nodemon": "3.1.14",
     "npm-run-all2": "9.1.0",
     "prettier": "3.10.2",
