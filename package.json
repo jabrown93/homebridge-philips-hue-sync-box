@@ -91,7 +91,7 @@
   },
   "overrides": {
     "@nestjs/swagger": {
-      "js-yaml": "5.5.0"
+      "js-yaml": "5.5.1"
     },
     "homebridge-config-ui-x": {
       "tar": "8.1.5"
