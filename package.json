@@ -46,17 +46,17 @@
     "lint:fix": "eslint src/**.ts --fix",
     "clean": "rimraf ./dist",
     "compile": "tsc",
-    "build": "npm-run-all clean compile",
+    "build": "npm run clean && npm run compile",
     "watch": "npm run setup-config && npm run build && npm link && nodemon",
     "semantic-release": "semantic-release --no-ci",
-    "release": "npm-run-all build test semantic-release",
+    "release": "npm run build && npm test && npm run semantic-release",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "prepare": "husky",
     "tsc": "tsc --noEmit",
     "setup-config": "if [ ! -f ./test/hbConfig/config.json ]; then cp ./test/hbConfig/config-template.json ./test/hbConfig/config.json; fi",
-    "prepack": "npm-run-all clean compile"
+    "prepack": "npm run build"
   },
   "prettier": "@jabrown93/dev-config/prettier",
   "dependencies": {
@@ -76,9 +76,9 @@
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
     "nodemon": "3.1.14",
-    "npm-run-all2": "9.1.0",
     "prettier": "3.10.3",
     "rimraf": "6.1.5",
+    "semantic-release": "26.0.2",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   },

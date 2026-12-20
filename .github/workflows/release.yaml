@@ -24,6 +24,8 @@ concurrency:
 jobs:
   release:
     uses: jabrown93/ci/.github/workflows/npm-release.yml@bdf1650c6e578fd24368e1c769fc2b5d0548bf6e # workflows-v3.0.11
+    with:
+      node-version: '26'
     permissions:
       contents: write
       issues: write
