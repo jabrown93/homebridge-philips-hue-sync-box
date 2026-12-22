@@ -78,7 +78,7 @@
     "nodemon": "3.1.14",
     "prettier": "3.10.3",
     "rimraf": "6.1.5",
-    "semantic-release": "26.0.2",
+    "semantic-release": "26.0.3",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   },
