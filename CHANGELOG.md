@@ -3,6 +3,8 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.2.5](https://github.com/jabrown93/homebridge-philips-hue-sync-box/compare/v3.2.4...v3.2.5) (2026-12-28)
+
 ## [3.2.4](https://github.com/jabrown93/homebridge-philips-hue-sync-box/compare/v3.2.3...v3.2.4) (2026-12-21)
 
 ## [3.2.3](https://github.com/jabrown93/homebridge-philips-hue-sync-box/compare/v3.2.2...v3.2.3) (2026-12-15)
