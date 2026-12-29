@@ -22,7 +22,7 @@ jobs:
     # release App, which is the only identity that bypasses beta's rulesets.
     permissions: {}
     steps:
-      - uses: jabrown93/ci/actions/merge-back@3f18d8e114711ea45699c1172080ddce147953e2 # merge-back-v1.1.2
+      - uses: jabrown93/ci/actions/merge-back@127240ddae1dc793afc65f8adbe92250d62ef1a1 # merge-back-v1.1.3
         with:
           app-id: ${{ secrets.APP_ID }}
           app-private-key: ${{ secrets.APP_PRIVATE_KEY }}
